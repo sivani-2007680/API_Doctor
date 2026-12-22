@@ -5,3 +5,5 @@ backend/data/
 frontend/dist/
 *.log
 .DS_Store
+INTERVIEW_GUIDE.md
+TEST_RESULTS.md
